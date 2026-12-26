@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "providers": [
+    "zenodo",
+    "hal",
+    "arxiv"
+  ],
+  "retired_dois": [],
+  "papers": [
+    {
+      "key": "alpha",
+      "title": "Depth estimates for interpolation",
+      "author": "A. Researcher",
+      "disclosure": "The author reviewed every proof. AI assisted with copyediting.",
+      "posted": "2025-01-02",
+      "revised": null,
+      "date_evidence": "EXAMPLE only. Replace with verified source of dates.",
+      "action": "first",
+      "draft": "12345678",
+      "doi": "10.5281/zenodo.12345678",
+      "doi_kind": "version",
+      "concept_doi": "",
+      "doi_evidence": "EXAMPLE only. Reopen the production draft and record the actual reservation.",
+      "print_own_doi": true,
+      "references": [
+        "10.5281/zenodo.12345679"
+      ],
+      "companions": [
+        "beta"
+      ],
+      "proof": {
+        "repository": "github.com/example/math",
+        "commit": "cd83c411718aec4b865d89ee536dfcab0191d138",
+        "printed": "cd83c411718a",
+        "anchor": "depth-estimates-for-interpolation",
+        "tree": "lean",
+        "lean": "4.19.0",
+        "scope": "verifies Theorems 1 and 2 for finite trees"
+      },
+      "tex": "alpha/main.tex",
+      "pdf": "alpha/main.pdf",
+      "archive": "alpha/source.tar.gz",
+      "extras": {},
+      "log": "alpha/main.log"
+    },
+    {
+      "key": "beta",
+      "title": "A lower bound for interpolation",
+      "author": "A. Researcher",
+      "disclosure": "The author reviewed every proof. AI assisted with copyediting.",
+      "posted": "2025-01-02",
+      "revised": null,
+      "date_evidence": "EXAMPLE only. Replace with verified source of dates.",
+      "action": "first",
+      "draft": "12345679",
+      "doi": "10.5281/zenodo.12345679",
+      "doi_kind": "version",
+      "concept_doi": "",
+      "doi_evidence": "EXAMPLE only. Reopen the production draft and record the actual reservation.",
+      "print_own_doi": true,
+      "references": [
+        "10.5281/zenodo.12345678"
+      ],
+      "companions": [
+        "alpha"
+      ],
+      "proof": {
+        "repository": "github.com/example/math",
+        "commit": "cd83c411718aec4b865d89ee536dfcab0191d138",
+        "printed": "cd83c411718a",
+        "anchor": "a-lower-bound-for-interpolation",
+        "tree": "lean",
+        "lean": "4.19.0",
+        "scope": "verifies Theorem 1 for finite trees"
+      },
+      "tex": "beta/main.tex",
+      "pdf": "beta/main.pdf",
+      "archive": "beta/source.tar.gz",
+      "extras": {},
+      "log": "beta/main.log"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Preprint Release"
+  short_description: "Check paper proofs, DOIs and files before a deposit"
+  default_prompt: "Use $preprint-release to audit my preprints and prepare a verified release without publishing."

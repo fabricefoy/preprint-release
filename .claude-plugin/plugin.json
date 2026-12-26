@@ -1,0 +1,9 @@
+{
+  "name": "preprint-release",
+  "version": "1.0.0",
+  "description": "Check research preprints, proof links and DOI citations before Zenodo, HAL or arXiv. No network action by the bundled scripts.",
+  "author": {
+    "name": "Fabrice A. Foy",
+    "url": "https://github.com/fabricefoy"
+  }
+}
